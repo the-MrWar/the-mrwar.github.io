@@ -1,1 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="13" fill="#05090b"/><path d="M8 47V17h8l16 17 16-17h8v30H45V30L32 44 19 30v17z" fill="#00f0d0"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#83fff3"/><stop offset="1" stop-color="#00a99d"/></linearGradient></defs>
+  <path d="M32 3 59 18v28L32 61 5 46V18Z" fill="#061114" stroke="url(#g)" stroke-width="2.8"/>
+  <text x="32" y="41" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="900" letter-spacing="-2" fill="url(#g)">MW</text>
+</svg>
