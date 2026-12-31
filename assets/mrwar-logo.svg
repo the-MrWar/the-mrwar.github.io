@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="MrWar emblem">
   <defs>
-    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#83fff3"/><stop offset=".52" stop-color="#00e5d4"/><stop offset="1" stop-color="#007d78"/></linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a8f5ff"/><stop offset=".52" stop-color="#00c7eb"/><stop offset="1" stop-color="#007fae"/></linearGradient>
     <radialGradient id="core" cx=".35" cy=".2" r=".9"><stop offset="0" stop-color="#102e32"/><stop offset="1" stop-color="#040b0e"/></radialGradient>
   </defs>
   <path d="M64 5 116 34v60l-52 29L12 94V34Z" fill="url(#core)" stroke="url(#edge)" stroke-width="4"/>
-  <path d="M64 14 108 39v50l-44 25L20 89V39Z" fill="none" stroke="#00e5d4" stroke-opacity=".25" stroke-width="1.5"/>
+  <path d="M64 14 108 39v50l-44 25L20 89V39Z" fill="none" stroke="#00c7eb" stroke-opacity=".25" stroke-width="1.5"/>
   <text x="64" y="83" text-anchor="middle" font-family="Arial,sans-serif" font-size="36" font-weight="900" letter-spacing="-3" fill="url(#edge)">MW</text>
   <path d="M43 99h42" stroke="#eafffc" stroke-opacity=".65" stroke-width="2" stroke-linecap="round"/>
 </svg>
