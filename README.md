@@ -1,16 +1,23 @@
 # theMrWar Website
 
-A responsive gaming website for theMrWar. English is the default language; use the FA / EN control to switch to Persian.
+A responsive neon-cyan gaming website for theMrWar.
 
-## Sections
-- Animated welcome intro and hero
-- Three featured-video placeholders
-- Aparat, Rubika and Donate links
-- Responsive layout and reduced-motion support
+## Design
+- Black and turquoise gaming theme.
+- Animated intro, ambient particles, scroll reveals and reading-progress line.
+- English by default with a Persian language switch.
+- Three featured-video placeholders.
+- Separate turquoise SVG icons for Aparat, Rubika and Donate.
 
-## Customize videos
-Edit the three cards in `index.html` and replace their placeholder thumbnail/title/description with your video details and links.
+## Official links
+- Aparat: https://www.aparat.com/the.Mr.War
+- Rubika: https://rubika.ir/theMrWar
+- Donate: https://daramet.com/theMrWar
+
+## Customize featured videos
+Edit the three video cards in index.html. Replace the preview blocks with your final video thumbnails and add relevant links when ready.
 
 ## GitHub Pages
-Repository: `the-MrWar/the-mrwar.github.io`
-Enable Pages in Settings → Pages, selecting Deploy from a branch → main → /(root).
+Repository: the-MrWar/the-mrwar.github.io
+
+Enable Pages in Settings, then select Deploy from a branch, main, and /(root).
