@@ -1,14 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
-  <defs>
-    <linearGradient id="r1" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9bfff6"/><stop offset="1" stop-color="#00d7c8"/></linearGradient>
-    <linearGradient id="r2" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#20e8d8"/><stop offset="1" stop-color="#006f70"/></linearGradient>
-    <linearGradient id="r3" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#00b9b0"/><stop offset="1" stop-color="#03363b"/></linearGradient>
-  </defs>
-  <path d="M64 8 111 35v58l-47 27-47-27V35Z" fill="#061316" stroke="#00e5d4" stroke-width="3"/>
-  <path d="m64 18 36 21-36 21-36-21Z" fill="url(#r1)"/>
-  <path d="M28 39 64 60v42L28 81Z" fill="url(#r2)"/>
-  <path d="m100 39-36 21v42l36-21Z" fill="url(#r3)"/>
-  <path d="m64 18 36 21-36 21-36-21Z" fill="none" stroke="#bafff7" stroke-opacity=".7" stroke-width="1.5"/>
-  <path d="M64 60v42M28 39l36 21 36-21" fill="none" stroke="#cafff9" stroke-opacity=".45" stroke-width="1.5"/>
-  <path d="m64 8 47 27v58l-47 27-47-27V35Z" fill="none" stroke="#80fff2" stroke-opacity=".36" stroke-width="1.5"/>
+<defs><linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a8f5ff"/><stop offset="1" stop-color="#19c9ed"/></linearGradient><linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#28d9f5"/><stop offset="1" stop-color="#006b9b"/></linearGradient><linearGradient id="d" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#00a9d6"/><stop offset="1" stop-color="#062d4b"/></linearGradient><filter id="g"><feGaussianBlur stdDeviation="2.5" result="x"/><feMerge><feMergeNode in="x"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<path d="M64 7 116 37v54l-52 30L12 91V37Z" fill="#06131c" stroke="#27d9f5" stroke-width="3" filter="url(#g)"/>
+<path d="m64 18 37 21-37 22-37-22Z" fill="url(#a)"/><path d="M27 39 64 61v43L27 82Z" fill="url(#b)"/><path d="m101 39-37 22v43l37-22Z" fill="url(#d)"/>
+<path d="m64 18 37 21-37 22-37-22Z M27 39l37 22 37-22 M64 61v43" fill="none" stroke="#b7f8ff" stroke-opacity=".8" stroke-width="2"/>
 </svg>
